@@ -1,19 +1,18 @@
 # Inception
 
 ## Goals
-Show differences between two environments
+* Show differences between two environments
   * Highlight when they are the same
   * Highlight what is intentionally different
-Works across orgs and spaces (more difficult)
-Learn more Go-lang, specifically TDD
-Follow UNIX diff conventions
-VCAP variables (potentially)
+* Learn more Go-lang, specifically TDD
+* Follow UNIX diff conventions
+* VCAP variables (potentially)
 
 ## Anti-goal
-Diffing apps across orgs and spaces
+* Works across orgs and spaces (more difficult)
 
 ## Integrations
-CF CLI plugin system
+* CF CLI plugin system
 
 ## User stories
 _As a developer_
